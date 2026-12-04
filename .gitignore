@@ -1,0 +1,5 @@
+node_modules/
+dist/
+# 遊戲素材：只在本機由 tools/extract_codex.py 產生，不可提交或公開
+public/codex/
+__pycache__/
